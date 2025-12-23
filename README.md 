@@ -1,0 +1,99 @@
+# FlowerShop Platform — Architecture Design Package
+
+This repository contains a professional architecture design package for the **FlowerShop Platform**, created as part of the *Designing Apps and APIs* course.
+
+The project focuses on architectural decision-making, system design, data modeling, API design, and operational considerations. No application code is included.
+
+---
+
+## 📦 Project Summary
+
+The FlowerShop Platform is a multi-branch flower shop system that supports:
+
+- Online ordering by customers
+- Bouquet assembly by florists
+- Delivery by couriers
+- Inventory tracking across branches
+- Supplier restocking workflows
+
+The system coordinates multiple user roles and asynchronous operational flows while maintaining data consistency and security.
+
+---
+
+## 📁 Repository Structure
+
+FLOWER-SHOP-DESIGN-PACKAGE/
+├── README.md
+├── docs/
+│   ├── design-package.md
+│   ├── phases.md
+│   ├── decisions/
+│   │   ├── ADR-001-architecture-style.md
+│   │   ├── ADR-002-api-paradigm.md
+│   │   └── ADR-003-database-choice.md
+│   └── diagrams/
+│       ├── Place order (customer) + async notify.png
+│       ├── Courier assignment + delivery status updates.png
+│       ├── Low-stock restock trigger → supplier notified.png
+│       ├── Delivery routing : geocoding integration.png
+│       ├── Data_scheme.png
+│       └── phases.png
+
+---
+
+## 📄 Documentation Overview
+
+### Main Design Document
+- **`docs/design-package.md`**  
+  Full architecture design package covering:
+  - Problem statement
+  - User flows
+  - Architecture decisions
+  - API design
+  - Data model
+  - Implementation team structure
+
+### Architecture Decisions (ADR)
+Located in `docs/decisions/`:
+- Architecture style (modular monolith)
+- API paradigm (REST)
+- Database choice (PostgreSQL)
+
+### Project Phases
+- **`docs/phases.md`**  
+  Describes MVP, Phase I (release-ready), Phase II, and future phases.
+
+### Diagrams
+All diagrams are located in `docs/diagrams/` and include:
+- High-level architecture
+- Data schema
+- Core sequence flows
+- Operational and async workflows
+
+---
+
+## 🧭 How to Review This Project
+
+1. Start with **README.md** (this file)
+2. Read **docs/design-package.md**
+3. Review **architecture and data diagrams**
+4. Check **ADR files** for decision rationale
+5. Review **phases.md** for system evolution
+
+---
+
+## 🎯 Design Goals
+
+- Clear separation of concerns
+- Realistic operational workflows
+- Appropriate complexity for an MVP
+- Justified architectural trade-offs
+- Alignment with non-functional requirements
+
+---
+
+## 👤 Author
+
+This project was created for academic purposes as part of a system design and architecture course.
+
+---
